@@ -1,0 +1,573 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "purpose": "Standardized variable naming for LLM-friendly consciousness data processing",
+    "target_system": "Aletheos Agent Prismos",
+    "last_updated": "2025-01-17T10:30:00Z",
+    "naming_philosophy": "dot_notation_hierarchical_descriptive"
+  },
+  "naming_conventions": {
+    "general_rules": {
+      "format": "system.category.subcategory.property",
+      "case_style": "snake_case",
+      "separator": ".",
+      "max_depth": 4,
+      "abbreviations": "avoid_unless_standard",
+      "consistency": "same_concept_same_name_across_systems"
+    },
+    "reserved_prefixes": {
+      "meta": "Metadata and system information",
+      "calc": "Calculated values and derived data",
+      "temp": "Temporal/time-based data",
+      "conf": "Confidence scores and validation",
+      "sym": "Symbolic interpretations and meanings",
+      "prac": "Practical applications and guidance"
+    }
+  },
+  "standardized_variables": {
+    "numerology": {
+      "core_numbers": {
+        "numerology.core.life_path": {
+          "description": "Life path number (birth date reduction)",
+          "data_type": "integer",
+          "range": "1-9, 11, 22, 33",
+          "example": 8
+        },
+        "numerology.core.expression": {
+          "description": "Expression number (full name reduction)",
+          "data_type": "integer",
+          "range": "1-9, 11, 22, 33",
+          "example": 5
+        },
+        "numerology.core.soul_urge": {
+          "description": "Soul urge number (vowels only)",
+          "data_type": "integer",
+          "range": "1-9, 11, 22, 33",
+          "example": 3
+        },
+        "numerology.core.personality": {
+          "description": "Personality number (consonants only)",
+          "data_type": "integer",
+          "range": "1-9, 11, 22, 33",
+          "example": 2
+        },
+        "numerology.core.maturity": {
+          "description": "Maturity number (life path + expression)",
+          "data_type": "integer",
+          "range": "1-9, 11, 22, 33",
+          "example": 4
+        }
+      },
+      "gematria": {
+        "numerology.gematria.full_name_value": {
+          "description": "Total gematria value of full name",
+          "data_type": "integer",
+          "example": 332
+        },
+        "numerology.gematria.first_name_value": {
+          "description": "Gematria value of first name only",
+          "data_type": "integer",
+          "example": 156
+        },
+        "numerology.gematria.reduction_pattern": {
+          "description": "Pattern of reduction to single digit",
+          "data_type": "string",
+          "example": "332 → 8"
+        }
+      },
+      "karmic": {
+        "numerology.karmic.debt_numbers": {
+          "description": "Array of karmic debt numbers present",
+          "data_type": "array",
+          "possible_values": [13, 14, 16, 19],
+          "example": []
+        },
+        "numerology.karmic.master_numbers": {
+          "description": "Array of master numbers present",
+          "data_type": "array",
+          "possible_values": [11, 22, 33],
+          "example": []
+        }
+      }
+    },
+    "human_design": {
+      "basic_info": {
+        "human_design.type.primary": {
+          "description": "Primary Human Design type",
+          "data_type": "string",
+          "possible_values": ["Generator", "Manifesting Generator", "Manifestor", "Projector", "Reflector"],
+          "example": "Generator"
+        },
+        "human_design.profile.line_1": {
+          "description": "First line of profile",
+          "data_type": "integer",
+          "range": "1-6",
+          "example": 2
+        },
+        "human_design.profile.line_2": {
+          "description": "Second line of profile",
+          "data_type": "integer",
+          "range": "1-6",
+          "example": 4
+        },
+        "human_design.profile.combined": {
+          "description": "Combined profile notation",
+          "data_type": "string",
+          "format": "X/Y",
+          "example": "2/4"
+        },
+        "human_design.strategy.primary": {
+          "description": "Primary strategy for type",
+          "data_type": "string",
+          "example": "Wait for an opportunity to respond"
+        },
+        "human_design.authority.type": {
+          "description": "Decision-making authority",
+          "data_type": "string",
+          "possible_values": ["Sacral", "Emotional", "Splenic", "Ego", "Self-Projected", "Mental", "Lunar"],
+          "example": "Sacral"
+        },
+        "human_design.definition.type": {
+          "description": "Energy definition pattern",
+          "data_type": "string",
+          "possible_values": ["Single Definition", "Split Definition", "Triple Split", "Quadruple Split", "No Definition"],
+          "example": "Single Definition"
+        },
+        "human_design.not_self.theme": {
+          "description": "Not-self theme for type",
+          "data_type": "string",
+          "possible_values": ["Frustration", "Anger", "Bitterness", "Disappointment"],
+          "example": "Frustration"
+        }
+      },
+      "variables": {
+        "human_design.variables.design.mind": {
+          "description": "Design (unconscious) mind variable",
+          "data_type": "string",
+          "possible_values": ["left_strategic", "right_contemplative"],
+          "example": "right_contemplative"
+        },
+        "human_design.variables.personality.mind": {
+          "description": "Personality (conscious) mind variable",
+          "data_type": "string",
+          "possible_values": ["left_strategic", "right_contemplative"],
+          "example": "left_strategic"
+        },
+        "human_design.variables.design.perspective": {
+          "description": "Design perspective variable",
+          "data_type": "string",
+          "possible_values": ["left_active", "right_receptive"],
+          "example": "right_receptive"
+        },
+        "human_design.variables.personality.perspective": {
+          "description": "Personality perspective variable",
+          "data_type": "string",
+          "possible_values": ["left_active", "right_receptive"],
+          "example": "right_receptive"
+        },
+        "human_design.variables.design.cognition": {
+          "description": "Design cognition variable",
+          "data_type": "string",
+          "possible_values": ["left_focused", "right_peripheral"],
+          "example": "left_focused"
+        },
+        "human_design.variables.personality.cognition": {
+          "description": "Personality cognition variable",
+          "data_type": "string",
+          "possible_values": ["left_focused", "right_peripheral"],
+          "example": "left_focused"
+        },
+        "human_design.variables.design.environment": {
+          "description": "Design environment variable",
+          "data_type": "string",
+          "example": "caves_valleys"
+        },
+        "human_design.variables.personality.environment": {
+          "description": "Personality environment variable",
+          "data_type": "string",
+          "example": "markets_networks"
+        }
+      },
+      "centers": {
+        "human_design.centers.defined": {
+          "description": "Array of defined energy centers",
+          "data_type": "array",
+          "possible_values": ["Head", "Ajna", "Throat", "G", "Heart", "Solar_Plexus", "Sacral", "Splenic", "Root"],
+          "example": ["Sacral", "Solar_Plexus", "Splenic"]
+        },
+        "human_design.centers.undefined": {
+          "description": "Array of undefined energy centers",
+          "data_type": "array",
+          "possible_values": ["Head", "Ajna", "Throat", "G", "Heart", "Solar_Plexus", "Sacral", "Splenic", "Root"],
+          "example": ["Head", "Ajna", "Throat", "G", "Heart", "Root"]
+        }
+      },
+      "gates": {
+        "human_design.gates.personality.primary": {
+          "description": "Primary personality gate",
+          "data_type": "integer",
+          "range": "1-64",
+          "example": 43
+        },
+        "human_design.gates.design.primary": {
+          "description": "Primary design gate",
+          "data_type": "integer",
+          "range": "1-64",
+          "example": 23
+        }
+      },
+      "channels": {
+        "human_design.channels.active": {
+          "description": "Array of active channel numbers",
+          "data_type": "array",
+          "example": ["23-43", "53-42"]
+        }
+      }
+    },
+    "vedic_astrology": {
+      "birth_chart": {
+        "vedic.chart.ascendant.sign": {
+          "description": "Ascendant zodiac sign",
+          "data_type": "string",
+          "possible_values": ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"],
+          "example": "Scorpio"
+        },
+        "vedic.chart.ascendant.degree": {
+          "description": "Ascendant degree position",
+          "data_type": "string",
+          "format": "DD°MM'",
+          "example": "15°42'"
+        },
+        "vedic.chart.ascendant.nakshatra": {
+          "description": "Ascendant nakshatra",
+          "data_type": "string",
+          "example": "Anuradha"
+        },
+        "vedic.chart.moon.sign": {
+          "description": "Moon zodiac sign",
+          "data_type": "string",
+          "example": "Gemini"
+        },
+        "vedic.chart.sun.sign": {
+          "description": "Sun zodiac sign",
+          "data_type": "string",
+          "example": "Cancer"
+        }
+      },
+      "planetary_positions": {
+        "vedic.planets.sun.sign": {
+          "description": "Sun sign position",
+          "data_type": "string",
+          "example": "Cancer"
+        },
+        "vedic.planets.sun.house": {
+          "description": "Sun house position",
+          "data_type": "integer",
+          "range": "1-12",
+          "example": 9
+        },
+        "vedic.planets.sun.degree": {
+          "description": "Sun degree position",
+          "data_type": "string",
+          "example": "27°09'"
+        }
+      },
+      "dasha_system": {
+        "vedic.dasha.current.major_lord": {
+          "description": "Current major dasha lord",
+          "data_type": "string",
+          "possible_values": ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"],
+          "example": "Rahu"
+        },
+        "vedic.dasha.current.sub_lord": {
+          "description": "Current sub-dasha lord",
+          "data_type": "string",
+          "possible_values": ["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn", "Rahu", "Ketu"],
+          "example": "Venus"
+        },
+        "vedic.dasha.current.period_start": {
+          "description": "Current dasha period start date",
+          "data_type": "string",
+          "format": "YYYY-MM-DD",
+          "example": "2024-02-25"
+        },
+        "vedic.dasha.current.period_end": {
+          "description": "Current dasha period end date",
+          "data_type": "string",
+          "format": "YYYY-MM-DD",
+          "example": "2025-07-30"
+        }
+      }
+    },
+    "biorhythm": {
+      "cycles": {
+        "biorhythm.physical.period_days": {
+          "description": "Physical cycle period in days",
+          "data_type": "integer",
+          "standard_value": 23,
+          "example": 23
+        },
+        "biorhythm.emotional.period_days": {
+          "description": "Emotional cycle period in days",
+          "data_type": "integer",
+          "standard_value": 28,
+          "example": 28
+        },
+        "biorhythm.intellectual.period_days": {
+          "description": "Intellectual cycle period in days",
+          "data_type": "integer",
+          "standard_value": 33,
+          "example": 33
+        },
+        "biorhythm.spiritual.period_days": {
+          "description": "Spiritual cycle period in days",
+          "data_type": "integer",
+          "standard_value": 53,
+          "example": 53
+        }
+      },
+      "current_state": {
+        "biorhythm.physical.current_value": {
+          "description": "Current physical biorhythm value",
+          "data_type": "float",
+          "range": "-1.0 to 1.0",
+          "example": 0.73
+        },
+        "biorhythm.emotional.current_value": {
+          "description": "Current emotional biorhythm value",
+          "data_type": "float",
+          "range": "-1.0 to 1.0",
+          "example": -0.42
+        },
+        "biorhythm.intellectual.current_value": {
+          "description": "Current intellectual biorhythm value",
+          "data_type": "float",
+          "range": "-1.0 to 1.0",
+          "example": 0.91
+        },
+        "biorhythm.spiritual.current_value": {
+          "description": "Current spiritual biorhythm value",
+          "data_type": "float",
+          "range": "-1.0 to 1.0",
+          "example": 0.15
+        }
+      }
+    },
+    "gene_keys": {
+      "core_gates": {
+        "gene_keys.life_work.gate_number": {
+          "description": "Life Work gate number",
+          "data_type": "integer",
+          "range": "1-64",
+          "example": 43
+        },
+        "gene_keys.life_work.shadow": {
+          "description": "Life Work shadow aspect",
+          "data_type": "string",
+          "example": "Deafness"
+        },
+        "gene_keys.life_work.gift": {
+          "description": "Life Work gift aspect",
+          "data_type": "string",
+          "example": "Insight"
+        },
+        "gene_keys.life_work.siddhi": {
+          "description": "Life Work siddhi aspect",
+          "data_type": "string",
+          "example": "Epiphany"
+        },
+        "gene_keys.evolution.gate_number": {
+          "description": "Evolution gate number",
+          "data_type": "integer",
+          "range": "1-64",
+          "example": 24
+        },
+        "gene_keys.radiance.gate_number": {
+          "description": "Radiance gate number",
+          "data_type": "integer",
+          "range": "1-64",
+          "example": 62
+        }
+      }
+    },
+    "sacred_geometry": {
+      "primary_patterns": {
+        "sacred_geometry.octagon.numerology_connection": {
+          "description": "Octagon connection to numerology",
+          "data_type": "string",
+          "example": "life_path_8"
+        },
+        "sacred_geometry.pentagram.numerology_connection": {
+          "description": "Pentagram connection to numerology",
+          "data_type": "string",
+          "example": "expression_5"
+        },
+        "sacred_geometry.triangle.numerology_connection": {
+          "description": "Triangle connection to numerology",
+          "data_type": "string",
+          "example": "soul_urge_3"
+        }
+      }
+    }
+  },
+  "temporal_variables": {
+    "current_state": {
+      "temp.current.date": {
+        "description": "Current calculation date",
+        "data_type": "string",
+        "format": "YYYY-MM-DD",
+        "example": "2025-01-17"
+      },
+      "temp.current.timestamp": {
+        "description": "Current calculation timestamp",
+        "data_type": "string",
+        "format": "ISO 8601",
+        "example": "2025-01-17T10:30:00Z"
+      }
+    },
+    "cycles": {
+      "temp.biorhythm.days_since_birth": {
+        "description": "Days elapsed since birth",
+        "data_type": "integer",
+        "example": 12210
+      },
+      "temp.dasha.days_remaining": {
+        "description": "Days remaining in current dasha",
+        "data_type": "integer",
+        "example": 195
+      }
+    }
+  },
+  "confidence_variables": {
+    "scoring": {
+      "conf.numerology.core_numbers": {
+        "description": "Confidence in numerology core calculations",
+        "data_type": "float",
+        "range": "0.0 to 1.0",
+        "example": 0.95
+      },
+      "conf.human_design.birth_data": {
+        "description": "Confidence in Human Design calculations",
+        "data_type": "float",
+        "range": "0.0 to 1.0",
+        "example": 1.0
+      },
+      "conf.vedic.planetary_positions": {
+        "description": "Confidence in Vedic astrology calculations",
+        "data_type": "float",
+        "range": "0.0 to 1.0",
+        "example": 1.0
+      }
+    }
+  },
+  "symbolic_variables": {
+    "interpretations": {
+      "sym.numerology.life_path.planetary": {
+        "description": "Planetary correspondence for life path",
+        "data_type": "string",
+        "example": "saturn"
+      },
+      "sym.numerology.life_path.element": {
+        "description": "Elemental correspondence for life path",
+        "data_type": "string",
+        "example": "earth"
+      },
+      "sym.numerology.life_path.archetype": {
+        "description": "Archetypal energy for life path",
+        "data_type": "string",
+        "example": "material_master"
+      }
+    }
+  },
+  "practical_variables": {
+    "applications": {
+      "prac.daily.optimal_activities": {
+        "description": "Recommended activities for current day",
+        "data_type": "array",
+        "example": ["structured_work", "communication_projects"]
+      },
+      "prac.timing.best_hours": {
+        "description": "Optimal hours for important activities",
+        "data_type": "array",
+        "example": ["09:00-11:00", "14:00-16:00"]
+      },
+      "prac.manifestation.techniques": {
+        "description": "Recommended manifestation techniques",
+        "data_type": "array",
+        "example": ["structured_goal_setting", "patient_persistence"]
+      }
+    }
+  },
+  "integration_variables": {
+    "cross_system": {
+      "integration.saturn_mercury_axis.strength": {
+        "description": "Strength of Saturn-Mercury integration pattern",
+        "data_type": "float",
+        "range": "0.0 to 1.0",
+        "example": 0.95
+      },
+      "integration.generator_hermit.balance": {
+        "description": "Balance of Generator-Hermit dynamic",
+        "data_type": "float",
+        "range": "0.0 to 1.0",
+        "example": 0.85
+      },
+      "integration.octave_resonance.harmony": {
+        "description": "Harmony level of octave resonance pattern",
+        "data_type": "float",
+        "range": "0.0 to 1.0",
+        "example": 0.9
+      }
+    }
+  },
+  "validation_rules": {
+    "data_types": {
+      "integer": "Whole numbers only, no decimals",
+      "float": "Decimal numbers with precision to 2 places",
+      "string": "Text values, use snake_case for multi-word",
+      "array": "List of values, consistent data types within",
+      "boolean": "True/false values only"
+    },
+    "naming_validation": {
+      "no_spaces": "Use underscores instead of spaces",
+      "no_capitals": "Use lowercase with underscores",
+      "descriptive": "Names should clearly indicate content",
+      "consistent": "Same concept = same name across systems",
+      "hierarchical": "Use dot notation for nested relationships"
+    },
+    "cross_reference": {
+      "numerology_human_design": "life_path_8 correlates with generator_sustainability",
+      "vedic_gene_keys": "planetary_positions correlate with gate_activations",
+      "biorhythm_timing": "cycle_peaks correlate with optimal_activity_windows"
+    }
+  },
+  "migration_mapping": {
+    "old_to_new": {
+      "PRL → DRL": "human_design.variables.design.mind + human_design.variables.personality.mind",
+      "life_path: 8": "numerology.core.life_path",
+      "Type: Generator": "human_design.type.primary",
+      "2/4 Profile": "human_design.profile.combined",
+      "Sacral Authority": "human_design.authority.type",
+      "Gate 43": "human_design.gates.personality.primary",
+      "Channel 23-43": "human_design.channels.active[0]",
+      "Rahu-Venus": "vedic.dasha.current.major_lord + vedic.dasha.current.sub_lord",
+      "Physical: 0.73": "biorhythm.physical.current_value"
+    }
+  },
+  "prismos_optimization": {
+    "query_patterns": {
+      "daily_guidance": "temp.current.date + biorhythm.*.current_value + vedic.dasha.current.*",
+      "decision_support": "human_design.authority.type + numerology.core.* + conf.*",
+      "timing_optimization": "biorhythm.*.current_value + vedic.dasha.* + temp.*",
+      "manifestation_support": "integration.* + prac.manifestation.* + sym.*",
+      "spiritual_growth": "gene_keys.*.* + human_design.variables.* + sacred_geometry.*"
+    },
+    "response_templates": {
+      "confidence_weighted": "Include conf.* scores in all responses",
+      "symbolic_rich": "Always include sym.* interpretations",
+      "practical_focused": "Emphasize prac.* applications",
+      "temporally_relevant": "Reference temp.* for current context",
+      "holistically_integrated": "Show integration.* patterns"
+    }
+  }
+}
