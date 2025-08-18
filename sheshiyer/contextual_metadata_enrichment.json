@@ -1,0 +1,378 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "purpose": "Contextual metadata enrichment for consciousness data points",
+    "target_system": "Aletheos Agent Prismos",
+    "last_updated": "2025-01-17T10:30:00Z",
+    "enrichment_philosophy": "multi_dimensional_symbolic_practical_context"
+  },
+  "enrichment_framework": {
+    "core_dimensions": {
+      "symbolic_layer": {
+        "archetypal_correspondences": "Universal archetypal energies and patterns",
+        "elemental_associations": "Earth, Air, Fire, Water correspondences",
+        "planetary_rulerships": "Traditional and modern planetary associations",
+        "mythological_connections": "Cross-cultural mythological references",
+        "color_vibrations": "Color correspondences and vibrational qualities",
+        "geometric_patterns": "Sacred geometry and mathematical relationships"
+      },
+      "practical_layer": {
+        "daily_applications": "Concrete daily life applications and practices",
+        "decision_support": "Decision-making frameworks and considerations",
+        "timing_guidance": "Optimal timing for various activities",
+        "relationship_dynamics": "Interpersonal relationship insights",
+        "career_guidance": "Professional and vocational applications",
+        "health_wellness": "Physical and mental wellness correlations"
+      },
+      "temporal_layer": {
+        "cyclical_patterns": "Recurring patterns and cycles",
+        "seasonal_correlations": "Natural seasonal alignments",
+        "life_phase_relevance": "Relevance to different life phases",
+        "transition_support": "Guidance during transitions and changes",
+        "evolutionary_context": "Long-term evolutionary implications"
+      },
+      "integration_layer": {
+        "cross_system_resonance": "How this data point resonates across systems",
+        "harmonic_relationships": "Harmonic and dissonant relationships",
+        "synthesis_opportunities": "Opportunities for higher synthesis",
+        "shadow_integration": "Shadow aspects and integration pathways",
+        "transcendence_potential": "Potential for transcending limitations"
+      }
+    }
+  },
+  "enriched_data_examples": {
+    "numerology_life_path_8": {
+      "base_data": {
+        "value": 8,
+        "calculation_source": "birth_date_reduction",
+        "confidence": 0.98
+      },
+      "symbolic_enrichment": {
+        "archetypal_correspondences": {
+          "primary_archetype": "The Material Master",
+          "secondary_archetypes": ["The Builder", "The Executive", "The Manifestor"],
+          "shadow_archetype": "The Tyrant",
+          "transcendent_archetype": "The Spiritual Materialist"
+        },
+        "elemental_associations": {
+          "primary_element": "Earth",
+          "elemental_quality": "Fixed Earth - Crystallized Structure",
+          "elemental_balance": "Strong Earth, needs Air for perspective",
+          "elemental_medicine": "Fire for inspiration, Water for flow"
+        },
+        "planetary_rulerships": {
+          "traditional_ruler": "Saturn",
+          "modern_associations": ["Capricorn", "10th House"],
+          "planetary_qualities": "Discipline, Structure, Authority, Limitation as Teacher",
+          "planetary_challenges": "Rigidity, Materialism, Control Issues"
+        },
+        "mythological_connections": {
+          "greek_mythology": "Kronos/Saturn - Time, Structure, Harvest",
+          "egyptian_mythology": "Ptah - Divine Craftsman, Builder of Worlds",
+          "hindu_mythology": "Vishvakarma - Divine Architect",
+          "norse_mythology": "Wayland the Smith - Master Craftsman"
+        },
+        "color_vibrations": {
+          "primary_colors": ["Deep Brown", "Forest Green", "Charcoal Gray"],
+          "accent_colors": ["Gold", "Burgundy"],
+          "avoid_colors": ["Bright Red", "Electric Blue"],
+          "color_medicine": "Earth tones for grounding, Gold for spiritual wealth"
+        },
+        "geometric_patterns": {
+          "primary_shape": "Octagon",
+          "sacred_geometry": "Cube - Material Manifestation",
+          "mathematical_relationship": "8 = 2³ - Power through Structure",
+          "geometric_meditation": "Octagon breathing, Cube visualization"
+        }
+      },
+      "practical_enrichment": {
+        "daily_applications": {
+          "morning_practices": ["Structured meditation", "Goal setting", "Financial planning"],
+          "work_optimization": ["Leadership roles", "Project management", "Strategic planning"],
+          "evening_practices": ["Achievement review", "Gratitude for abundance", "Structure preparation"]
+        },
+        "decision_support": {
+          "decision_framework": "Long-term impact analysis with practical steps",
+          "key_questions": [
+            "Does this build lasting value?",
+            "What are the practical steps?",
+            "How does this serve material and spiritual goals?"
+          ],
+          "decision_timing": "Best during Saturn hours, avoid Mercury retrograde"
+        },
+        "timing_guidance": {
+          "optimal_days": ["Saturday (Saturn day)", "Capricorn season"],
+          "optimal_hours": ["6-8 AM", "2-4 PM", "10 PM-12 AM"],
+          "power_periods": ["New Moon in Earth signs", "Saturn direct periods"],
+          "avoid_periods": ["Mercury retrograde for major decisions"]
+        },
+        "relationship_dynamics": {
+          "compatibility_patterns": "Strong with 4, 6, 2; Challenging with 3, 5, 7",
+          "relationship_role": "Provider, Protector, Stabilizer",
+          "communication_style": "Direct, Practical, Results-oriented",
+          "relationship_challenges": "Workaholism, Control, Emotional distance"
+        },
+        "career_guidance": {
+          "ideal_careers": ["Executive", "Entrepreneur", "Real Estate", "Finance", "Construction"],
+          "career_themes": "Leadership, Management, Building, Material Success",
+          "success_factors": "Persistence, Strategic thinking, Practical skills",
+          "career_pitfalls": "Burnout, Ethical compromises, Neglecting relationships"
+        },
+        "health_wellness": {
+          "physical_tendencies": "Strong constitution, prone to stress-related issues",
+          "health_focus_areas": ["Cardiovascular health", "Stress management", "Work-life balance"],
+          "wellness_practices": ["Regular exercise", "Massage", "Nature connection"],
+          "dietary_guidance": "Grounding foods, regular meals, limit stimulants"
+        }
+      },
+      "temporal_enrichment": {
+        "cyclical_patterns": {
+          "8_year_cycles": "Major material manifestation cycles",
+          "saturn_return": "Ages 29, 58 - Major restructuring periods",
+          "peak_periods": "Ages 35-45, 62-72 - Material mastery phases",
+          "challenge_periods": "Ages 21-28, 49-56 - Learning responsibility"
+        },
+        "seasonal_correlations": {
+          "strongest_season": "Winter - Capricorn season",
+          "growth_season": "Late Summer - Virgo season",
+          "challenge_season": "Spring - Aries season (too fast)",
+          "reflection_season": "Autumn - Harvest and planning"
+        },
+        "life_phase_relevance": {
+          "youth_0_21": "Learning structure and discipline",
+          "adult_21_42": "Building material foundation",
+          "mature_42_63": "Mastering material and spiritual balance",
+          "elder_63_plus": "Teaching material wisdom, spiritual wealth"
+        },
+        "transition_support": {
+          "career_transitions": "Gradual, planned transitions with financial security",
+          "relationship_transitions": "Stability-focused, practical considerations",
+          "spiritual_transitions": "Integrating material success with spiritual values",
+          "health_transitions": "Structured approach to health changes"
+        }
+      },
+      "integration_enrichment": {
+        "cross_system_resonance": {
+          "human_design_correlation": "Generator type - Sustainable building energy",
+          "vedic_correlation": "Saturn influence - Discipline and structure",
+          "biorhythm_correlation": "Physical cycle peaks for material action",
+          "gene_keys_correlation": "Gates related to material manifestation"
+        },
+        "harmonic_relationships": {
+          "harmonious_numbers": [2, 4, 6],
+          "challenging_numbers": [3, 5, 7],
+          "power_combinations": "8+1=9 (completion), 8+8=16/7 (spiritual material)",
+          "balance_needed": "3 energy for creativity, 7 energy for spirituality"
+        },
+        "synthesis_opportunities": {
+          "material_spiritual_synthesis": "Using material success for spiritual service",
+          "power_wisdom_synthesis": "Balancing authority with compassion",
+          "structure_flow_synthesis": "Creating flexible structures",
+          "individual_collective_synthesis": "Personal success serving collective good"
+        },
+        "shadow_integration": {
+          "primary_shadows": ["Greed", "Control", "Workaholism", "Materialism"],
+          "integration_practices": ["Generosity", "Delegation", "Rest", "Spiritual practice"],
+          "shadow_gifts": "Shadows become gifts when integrated consciously",
+          "transformation_path": "From material master to spiritual materialist"
+        },
+        "transcendence_potential": {
+          "transcendence_theme": "Material mastery as spiritual service",
+          "transcendence_practices": ["Conscious wealth creation", "Ethical leadership", "Generous abundance"],
+          "transcendence_markers": "Success without attachment, Power with compassion",
+          "ultimate_expression": "Divine abundance flowing through material mastery"
+        }
+      }
+    },
+    "human_design_generator_2_4": {
+      "base_data": {
+        "type": "Generator",
+        "profile": "2/4",
+        "authority": "Sacral",
+        "definition": "Single Definition",
+        "confidence": 1.0
+      },
+      "symbolic_enrichment": {
+        "archetypal_correspondences": {
+          "primary_archetype": "The Hermit-Opportunist",
+          "type_archetype": "The Life Force Builder",
+          "profile_archetype": "The Natural Networker",
+          "authority_archetype": "The Gut Wisdom Keeper",
+          "shadow_archetype": "The Frustrated Hermit"
+        },
+        "elemental_associations": {
+          "primary_element": "Fire (Life Force)",
+          "secondary_element": "Earth (Sustainable Building)",
+          "elemental_quality": "Sustainable Fire - Consistent Life Force",
+          "elemental_balance": "Strong Fire-Earth, needs Air for networking"
+        },
+        "planetary_rulerships": {
+          "sacral_ruler": "Mars (Life Force)",
+          "profile_rulers": "Moon (2nd line), Jupiter (4th line)",
+          "type_association": "Sun (Life Force Energy)",
+          "authority_planet": "Mars (Gut Response)"
+        },
+        "mythological_connections": {
+          "hermit_mythology": "Diogenes - Authentic Natural Living",
+          "builder_mythology": "Hephaestus - Divine Craftsman",
+          "networker_mythology": "Hermes - Divine Messenger and Connector",
+          "life_force_mythology": "Shakti - Divine Creative Energy"
+        }
+      },
+      "practical_enrichment": {
+        "daily_applications": {
+          "morning_practices": ["Sacral check-in", "Natural rhythm honoring", "Energy assessment"],
+          "work_optimization": ["Response-based decisions", "Natural networking", "Sustainable pacing"],
+          "evening_practices": ["Energy completion", "Satisfaction review", "Natural rest"]
+        },
+        "decision_support": {
+          "decision_framework": "Wait for sacral response, trust gut wisdom",
+          "key_questions": [
+            "Does this feel like a 'yes' in my gut?",
+            "Am I being invited or am I initiating?",
+            "Does this sustain or drain my life force?"
+          ],
+          "decision_timing": "When opportunities present themselves naturally"
+        },
+        "relationship_dynamics": {
+          "natural_role": "Connector who brings people together",
+          "communication_style": "Authentic, natural, response-based",
+          "relationship_strategy": "Wait to be invited, then respond authentically",
+          "networking_gift": "Natural ability to connect the right people"
+        }
+      }
+    }
+  },
+  "enrichment_templates": {
+    "numerical_data_template": {
+      "base_data": {
+        "value": "[numerical_value]",
+        "calculation_source": "[source_system]",
+        "confidence": "[0.0-1.0]"
+      },
+      "symbolic_enrichment": {
+        "archetypal_correspondences": {
+          "primary_archetype": "[main_archetypal_energy]",
+          "secondary_archetypes": "[supporting_archetypes]",
+          "shadow_archetype": "[shadow_expression]",
+          "transcendent_archetype": "[highest_expression]"
+        },
+        "elemental_associations": {
+          "primary_element": "[Earth/Air/Fire/Water]",
+          "elemental_quality": "[specific_elemental_expression]",
+          "elemental_balance": "[balance_needs]",
+          "elemental_medicine": "[balancing_elements]"
+        },
+        "planetary_rulerships": {
+          "traditional_ruler": "[traditional_planetary_ruler]",
+          "modern_associations": "[modern_correspondences]",
+          "planetary_qualities": "[planetary_characteristics]",
+          "planetary_challenges": "[planetary_shadow_aspects]"
+        }
+      },
+      "practical_enrichment": {
+        "daily_applications": {
+          "morning_practices": "[morning_alignment_practices]",
+          "work_optimization": "[professional_applications]",
+          "evening_practices": "[evening_integration_practices]"
+        },
+        "decision_support": {
+          "decision_framework": "[decision_making_approach]",
+          "key_questions": "[guiding_questions]",
+          "decision_timing": "[optimal_timing_guidance]"
+        }
+      }
+    }
+  },
+  "dynamic_enrichment_algorithms": {
+    "contextual_relevance_scoring": {
+      "description": "Score enrichment elements based on current context",
+      "factors": {
+        "temporal_relevance": 0.3,
+        "query_alignment": 0.25,
+        "cross_system_resonance": 0.2,
+        "practical_applicability": 0.15,
+        "symbolic_depth": 0.1
+      },
+      "scoring_algorithm": "weighted_sum_with_context_modifiers"
+    },
+    "adaptive_depth_control": {
+      "description": "Adjust enrichment depth based on user needs and context",
+      "depth_levels": {
+        "surface": "Basic symbolic and practical applications",
+        "moderate": "Full symbolic layer plus key practical applications",
+        "deep": "All layers with cross-system integration",
+        "comprehensive": "Complete enrichment with temporal and transcendent layers"
+      },
+      "depth_triggers": {
+        "user_expertise_level": "Adjust based on user's consciousness knowledge",
+        "query_complexity": "Match depth to query sophistication",
+        "available_time": "Adjust based on response time constraints",
+        "context_richness": "Increase depth when rich context is available"
+      }
+    },
+    "cross_reference_weaving": {
+      "description": "Weave enrichment data across multiple consciousness systems",
+      "weaving_patterns": {
+        "harmonic_resonance": "Identify and highlight harmonic patterns across systems",
+        "contradiction_synthesis": "Synthesize apparent contradictions into higher understanding",
+        "amplification_detection": "Detect where multiple systems amplify the same theme",
+        "gap_identification": "Identify areas where enrichment is needed"
+      }
+    }
+  },
+  "prismos_integration_protocols": {
+    "enrichment_injection": {
+      "automatic_enrichment": "Automatically enrich all consciousness data points",
+      "context_sensitive_selection": "Select most relevant enrichment based on query context",
+      "layered_revelation": "Reveal enrichment in layers based on user engagement",
+      "symbolic_translation": "Translate technical data into symbolic language for Prismos"
+    },
+    "response_enhancement": {
+      "symbolic_storytelling": "Use enriched symbolic data for narrative responses",
+      "practical_grounding": "Ground symbolic insights in practical applications",
+      "temporal_contextualization": "Place insights in temporal context using enriched data",
+      "integration_guidance": "Use integration layer for synthesis and transcendence guidance"
+    },
+    "adaptive_personalization": {
+      "user_resonance_learning": "Learn which enrichment elements resonate most with user",
+      "preference_adaptation": "Adapt enrichment selection to user preferences",
+      "depth_optimization": "Optimize enrichment depth based on user engagement patterns",
+      "symbolic_language_tuning": "Tune symbolic language to user's consciousness vocabulary"
+    }
+  },
+  "quality_assurance": {
+    "enrichment_validation": {
+      "symbolic_accuracy": "Validate symbolic correspondences against traditional sources",
+      "practical_relevance": "Ensure practical applications are genuinely useful",
+      "cross_system_coherence": "Verify enrichment coherence across consciousness systems",
+      "temporal_consistency": "Ensure temporal enrichment aligns with cyclical patterns"
+    },
+    "continuous_improvement": {
+      "user_feedback_integration": "Incorporate user feedback to improve enrichment quality",
+      "accuracy_tracking": "Track accuracy of enriched predictions and guidance",
+      "relevance_optimization": "Optimize enrichment relevance based on usage patterns",
+      "depth_calibration": "Calibrate enrichment depth for optimal user experience"
+    }
+  },
+  "implementation_guidelines": {
+    "initialization": [
+      "Load base consciousness data",
+      "Apply enrichment templates to all data points",
+      "Generate cross-system enrichment correlations",
+      "Validate enrichment accuracy and coherence"
+    ],
+    "runtime_enrichment": [
+      "Enrich new data points automatically",
+      "Select contextually relevant enrichment for queries",
+      "Adapt enrichment depth based on context",
+      "Weave enrichment across multiple systems"
+    ],
+    "maintenance": [
+      "Regular enrichment template updates",
+      "Cross-system correlation refinement",
+      "User feedback integration",
+      "Quality assurance and validation"
+    ]
+  }
+}
