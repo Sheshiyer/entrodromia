@@ -1,0 +1,26 @@
+{
+  "philosophical_concepts": [
+    {
+      "title": "Pythagorean Number Symbolism",
+      "points": [
+        "Numbers as the secret essence of all things",
+        "The cosmos is harmoniously ordered by number",
+        "Each number carries qualitative meaning beyond quantity"
+      ]
+    },
+    {
+      "title": "Sacred Numbers and Their Meanings",
+      "numbers": {
+        "1": "Monad - Unity, source of all numbers",
+        "2": "Dyad - Duality, polarity, the interplay of opposites",
+        "3": "Triad - First true number, harmony, proportion",
+        "4": "Tetrad - Material order, justice, four elements",
+        "5": "Pentad - Life, human microcosm, health",
+        "6": "Hexad - Creation, perfection (sum of its divisors)",
+        "7": "Heptad - Cosmic spheres, sacred number of planets",
+        "8": "Ogdoad - Cosmic balance, octave, completion",
+        "9": "Ennead - Completion, universality, triple triad"
+      }
+    }
+  ]
+}
